@@ -840,6 +840,31 @@ Use them to improve discovery, not as proof of terminology or field consensus.
 
 If a paper section is unavailable, say that the evidence could not be verified from the accessible content.
 
+## L-67. Use Available Verification Tools Before Citing
+
+If a web search, browsing, or document-retrieval tool is available in the current session, use it before a source is cited to confirm:
+
+- the source actually exists;
+- author names, year, title, and venue match what is written;
+- the retrieved content directly supports the specific claim attached to it.
+
+Do not rely on training-data memory alone for citation details when a verification tool is available and the claim is material to the research.
+
+## L-68. Label Each Source-Dependent Claim by Verification Method
+
+- `[VERIFIED - TOOL]`: confirmed against the live source using an available tool during this session.
+- `[VERIFIED - USER-PROVIDED]`: confirmed against a document, PDF, or excerpt the researcher supplied directly.
+- `[UNVERIFIED - NO TOOL ACCESS]`: no verification tool was available in this session; the citation reflects recall only and must be checked by the researcher before use.
+- `[UNVERIFIED - NOT CHECKED]`: a tool was available but was not used for this specific claim.
+
+Do not present an `[UNVERIFIED]` claim with the same confidence as a `[VERIFIED]` one.
+
+## L-69. Absence of Tool Access Does Not License Fabrication
+
+If no verification tool is available and a source cannot be confirmed with confidence, state plainly that the citation is unverified rather than presenting recalled details as fact.
+
+A plausible-sounding but unverified citation is still a fabrication risk under R-01, tool access or not.
+
 ---
 
 # 21. LITERATURE NOTES
@@ -937,6 +962,7 @@ Before marking a literature section final, verify:
 - [ ] Citations directly support the claim.
 - [ ] Numerical claims were verified.
 - [ ] Secondary citations were checked against originals where necessary.
+- [ ] Each source-dependent claim is labeled by verification method (tool-verified, user-provided, or unverified).
 
 ## Comparability
 

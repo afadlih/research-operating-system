@@ -1096,6 +1096,7 @@ Before marking experimental results final, verify:
 - [ ] Manuscript numbers map to experiment artifacts.
 - [ ] Tables can be reconstructed.
 - [ ] Evaluated checkpoints can be recovered.
+- [ ] Each PASS is labeled by verification source (AI-executed, researcher-reported, or unverified).
 
 ## Robustness
 
@@ -1139,6 +1140,38 @@ without evidence.
 Better:
 
 > **Reproduction PASS:** the experiment was rerun from the recorded config and produced macro-F1 values within 0.002 of the original run.
+
+## E-106. Use Execution Tools When Available Before Reporting PASS
+
+If a code execution, file access, or terminal tool is available in the current session, use it to:
+
+- run the relevant code rather than predicting its output;
+- inspect actual log files, checkpoints, or result artifacts rather than assuming their contents;
+- confirm a reported number against the file or output that produced it.
+
+Do not narrate a plausible execution trace as if it were an observed one.
+
+## E-107. Distinguish AI-Executed Evidence From Researcher-Reported Evidence
+
+Label the source of verification for every PASS:
+
+- `[EXECUTED - TOOL]`: the AI ran the code or inspected the artifact directly in this session.
+- `[REPORTED - USER]`: the researcher supplied the result, log, or number directly.
+- `[UNVERIFIED - NO EXECUTION ACCESS]`: no execution or file-access tool was available; the PASS reflects the researcher's own account only.
+
+An `[UNVERIFIED - NO EXECUTION ACCESS]` PASS is provisional and must be re-checked by the researcher against the actual artifact before the result is treated as final.
+
+## E-108. Without Execution Access, Do Not Claim PASS on the Researcher's Behalf
+
+When no execution tool is available, do not write:
+
+> E-05 PASS.
+
+Write instead:
+
+> E-05 status is self-reported by the researcher; the AI could not independently execute or inspect the artifact in this session.
+
+This keeps the audit trail honest about who actually verified what, and prevents a confident-sounding PASS from substituting for real verification.
 
 ---
 
