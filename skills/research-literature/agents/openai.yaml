@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Literature"
+  short_description: "Tinjauan pustaka dan penilaian sumber."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#B45309"
+  default_prompt: "$research-literature Cari dan nilai sumber untuk tinjauan pustaka skripsiku."
+policy:
+  allow_implicit_invocation: true

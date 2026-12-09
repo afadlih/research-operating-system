@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Audit"
+  short_description: "Audit akhir naskah sebelum diserahkan."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#334155"
+  default_prompt: "$research-audit Audit akhir naskah skripsiku sebelum diserahkan."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Core"
+  short_description: "Tata kelola riset disiplin, bukti dulu klaim kemudian."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#1E40AF"
+  default_prompt: "Muat research-core dulu, lalu kerjakan tugas risetku dengan bukti dulu, klaim kemudian."
+policy:
+  allow_implicit_invocation: true
