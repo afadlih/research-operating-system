@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Human"
+  short_description: "Riset yang melibatkan manusia."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#DB2777"
+  default_prompt: "$research-human Bantu desain riset yang melibatkan manusia sebagai partisipan."
+policy:
+  allow_implicit_invocation: true

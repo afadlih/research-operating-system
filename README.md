@@ -15,6 +15,7 @@
 - [Who Is This For?](#who-is-this-for)
 - [Canonical Research Lifecycle](#canonical-research-lifecycle)
 - [How It Works](#how-it-works)
+- [Installable Skills (v1.2.2)](#installable-skills-v122)
 - [Beginner Journey](#beginner-journey)
 - [Using in Your Research Project](#using-in-your-research-project)
 - [Supported Platforms](#supported-platforms)
@@ -178,6 +179,23 @@ my-research-project/
 
 ---
 
+## Installable Skills (v1.2.2)
+
+The same system as installable Agent Skills — one format for Claude Code,
+Gemini CLI, OpenAI Codex, Cursor, and GitHub Copilot, plus ChatGPT / Gemini
+app via knowledge upload. Eight skills in `skills/`: `research-core`,
+`research-writing` (including naturalization and claim–evidence calibration),
+`research-literature`, `research-methodology`, `research-experiment`,
+`research-analysis`, `research-human`, `research-audit`.
+
+Install: see [QUICKSTART.md](QUICKSTART.md) (Windows, Mac/Linux, manual, and
+app upload), or run `install.sh` / `install.ps1`. Details per platform:
+[INSTALL-ALL-AI.md](INSTALL-ALL-AI.md). Validate with
+`python3 validate.py`. Attribution for adapted sources:
+[ATTRIBUTION.md](ATTRIBUTION.md).
+
+---
+
 ## Research Integrity and Disclaimers
 
 Research OS supports research quality; **it does not guarantee it**.
@@ -201,6 +219,15 @@ research-operating-system/
 |-- LICENSE                            # MIT License
 |-- CONTRIBUTING.md                    # How to contribute
 |-- CHANGELOG.md                       # Version history
+|-- AGENTS.md                          # Agent instructions (Codex, Cursor, Copilot)
+|-- CLAUDE.md                          # Same rules for Claude Code
+|-- GEMINI.md                          # Same rules for Gemini CLI
+|-- QUICKSTART.md                      # Install the skills (v1.2.2)
+|-- INSTALL-ALL-AI.md                  # Per-platform install details
+|-- ATTRIBUTION.md                     # Attribution for adapted sources
+|-- install.sh / install.ps1           # Installers (Mac/Linux, Windows)
+|-- validate.py                        # Skill validator
+|-- evals/                             # Skill test prompts and results
 |
 |-- docs/                              # User documentation
 |   |-- USER-GUIDE-EN.md               # English user guide
@@ -227,6 +254,17 @@ research-operating-system/
 |   |-- 09-project-context-template.md # Template for PROJECT-CONTEXT.md
 |   |-- 10-research-domain-adaptation.md # Multi-domain support
 |   \-- 11-research-background-generator.md # Background section guide
+|   \-- 12-research-writing-naturalization.md # Naturalization module
+|
+|-- skills/                            # Installable Agent Skills (v1.2.2)
+|   |-- research-core/                 # Governance, evidence before claims
+|   |-- research-writing/              # Writing, naturalization, calibration
+|   |-- research-literature/           # Literature review
+|   |-- research-methodology/          # Methodology design
+|   |-- research-experiment/           # Experiment validation
+|   |-- research-analysis/             # Analysis
+|   |-- research-human/                # Human subjects
+|   \-- research-audit/               # Final audit
 |
 \-- assets/
     \-- images/                        # Diagrams and visuals
@@ -246,6 +284,8 @@ research-operating-system/
 | [Prompt Library (EN)](prompts/PROMPT-LIBRARY-EN.md) | Ready-to-use prompts (English) |
 | [Pustaka Prompt (ID)](prompts/PROMPT-LIBRARY-ID.md) | Prompt siap pakai (Indonesia) |
 | [RESEARCH.md](research-protocol/RESEARCH.md) | Main research router |
+| [QUICKSTART.md](QUICKSTART.md) | Install the skills (v1.2.2) |
+| [INSTALL-ALL-AI.md](INSTALL-ALL-AI.md) | Per-platform install details |
 
 ---
 

@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Writing"
+  short_description: "Menulis akademik Bahasa Indonesia berbasis bukti."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#047857"
+  default_prompt: "$research-writing Tulis atau edit bab skripsiku dengan bukti dan sitasi yang benar."
+policy:
+  allow_implicit_invocation: true

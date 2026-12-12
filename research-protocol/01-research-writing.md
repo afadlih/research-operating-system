@@ -26,6 +26,8 @@ Priority order:
 
 **accuracy > source fidelity > logical coherence > consistency > clarity > author voice > stylistic polish**
 
+> Naturalization is covered in `12-research-writing-naturalization.md`. Load that module together with this module when the prose is in Indonesian and needs naturalization. Module 12 does not override this module. Accuracy still outranks style.
+
 ---
 
 ## 2. Role
@@ -59,6 +61,8 @@ If a citation does not support the claim, remove or revise the claim.
 If a paragraph sounds good but the reasoning is invalid, fix the reasoning first.
 
 Writing quality is not a substitute for research validity.
+
+> Module 12 is subordinate to this module and to the Core. If a naturalization rule conflicts with evidence, terminology consistency, or source fidelity, the Core and this module win.
 
 ---
 
@@ -551,6 +555,23 @@ End on:
 - the bounded implication;
 - the limitation;
 - the concrete future research need.
+
+### Naturalization
+
+See `12-research-writing-naturalization.md` for the full naturalization rules.
+
+Summary, in ROS terms:
+
+- Vary sentence length, but keep clarity.
+- Do not force lists into three items.
+- Connect related thoughts instead of chaining short sentences.
+- Vary paragraph structure.
+- Reduce generic openings.
+- Use active voice when the actor matters, passive only when needed.
+- Take a clear position when evidence is solid.
+- Use em dashes and exclamation marks sparingly.
+- Replace generic claims with verified specifics, never with invented specifics.
+- Check generic words against the reference list, but keep a technical term when it is the correct and consistent term.
 
 ---
 

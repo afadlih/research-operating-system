@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Experiment"
+  short_description: "Pelaksanaan dan validasi eksperimen."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#BE123C"
+  default_prompt: "$research-experiment Periksa desain dan reproduksibilitas eksperimenku."
+policy:
+  allow_implicit_invocation: true

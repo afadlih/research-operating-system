@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Methodology"
+  short_description: "Desain metodologi riset."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#0E7490"
+  default_prompt: "$research-methodology Bantu desain metodologi skripsiku."
+policy:
+  allow_implicit_invocation: true

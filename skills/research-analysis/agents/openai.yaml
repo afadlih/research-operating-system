@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Analysis"
+  short_description: "Analisis dan interpretasi hasil riset."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#4D7C0F"
+  default_prompt: "$research-analysis Analisis hasil risetku dengan effect size dan ketidakpastian."
+policy:
+  allow_implicit_invocation: true

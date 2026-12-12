@@ -81,6 +81,20 @@ Use for:
 - natural scholarly prose;
 - writing quality audit.
 
+### `12-research-writing-naturalization.md`
+
+Load together with `01-research-writing.md` when the task involves Indonesian academic prose that needs naturalization.
+
+Use for:
+
+- naturalization of Indonesian academic prose;
+- sentence-length and paragraph-structure variation;
+- reduction of generic AI patterns;
+- generic word and phrase checking;
+- style audit, after evidence audit.
+
+Do not load this module alone without CORE and without module 01.
+
 ### `02-research-human.md`
 
 Load when people are part of the study.
@@ -244,6 +258,15 @@ Load:
 2. `03-research-literature.md`
 3. `01-research-writing.md`
 
+### Writing with naturalization
+
+Load:
+
+1. `00-RESEARCH-CORE.md`
+2. `01-research-writing.md`
+3. `12-research-writing-naturalization.md`
+4. The relevant task module, for example `03-research-literature.md` for a literature review
+
 ---
 
 ## 5. Task Routing Table
@@ -273,6 +296,11 @@ Load:
 | Write results | CORE + ANALYSIS + WRITING |
 | Write discussion | CORE + LITERATURE + ANALYSIS + WRITING |
 | Write conclusion | CORE + ANALYSIS + WRITING |
+| Naturalize Indonesian academic prose | CORE + WRITING + NATURALIZATION |
+| Write literature review in Indonesian | CORE + LITERATURE + WRITING + NATURALIZATION |
+| Write results in Indonesian | CORE + ANALYSIS + WRITING + NATURALIZATION |
+| Write discussion in Indonesian | CORE + LITERATURE + ANALYSIS + WRITING + NATURALIZATION |
+| Audit writing style | CORE + WRITING + NATURALIZATION + AUDIT |
 | Audit whole thesis | ALL relevant modules |
 | Final research verification | CORE + all modules used in the study |
 
@@ -379,6 +407,7 @@ Load:
 - CORE
 - relevant task module(s)
 - WRITING
+- NATURALIZATION when the prose is in Indonesian and needs naturalization
 
 Produce:
 
@@ -392,6 +421,10 @@ Produce:
 Gate:
 
 > Does the prose accurately represent the verified research?
+
+Additional gate when naturalization is loaded:
+
+> Does the prose read naturally in Indonesian without generic AI patterns, while still accurately representing the verified research?
 
 ### Phase 6: Final Audit
 
@@ -560,6 +593,7 @@ Examples:
 - `M-XX` = methodology
 - `E-XX` = experiment
 - `A-XX` = analysis
+- `N-XX` = naturalization
 
 Format:
 
